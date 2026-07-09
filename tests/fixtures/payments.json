@@ -1,0 +1,8 @@
+[
+  { "id": "P1", "client_id": "C1", "amount": 1500.00, "date": "2026-03-10" },
+  { "id": "P2", "client_id": "C1", "amount": 980.00,  "date": "2026-03-20" },
+  { "id": "P3", "client_id": "C1", "amount": 750.00,  "date": "2026-04-10" },
+  { "id": "P4", "client_id": "C1", "amount": 300.00,  "date": "2026-05-15" },
+  { "id": "P5", "client_id": "C2", "amount": 200.00,  "date": "2026-03-10" },
+  { "id": "P6", "client_id": "C2", "amount": 195.00,  "date": "2026-03-05" }
+]

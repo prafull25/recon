@@ -1,0 +1,626 @@
+[
+  {
+    "id": "P1",
+    "client_id": "C1",
+    "amount": 648.15,
+    "date": "2026-07-27"
+  },
+  {
+    "id": "P2",
+    "client_id": "C7",
+    "amount": 4169.79,
+    "date": "2026-12-18"
+  },
+  {
+    "id": "P3",
+    "client_id": "C5",
+    "amount": 3538.92,
+    "date": "2026-02-11"
+  },
+  {
+    "id": "P4",
+    "client_id": "C5",
+    "amount": 1250.1,
+    "date": "2026-06-01"
+  },
+  {
+    "id": "P5",
+    "client_id": "C3",
+    "amount": 3968.48,
+    "date": "2026-05-02"
+  },
+  {
+    "id": "P6",
+    "client_id": "C8",
+    "amount": 2058.3,
+    "date": "2026-12-05"
+  },
+  {
+    "id": "P7",
+    "client_id": "C6",
+    "amount": 4755.19,
+    "date": "2026-12-15"
+  },
+  {
+    "id": "P8",
+    "client_id": "C1",
+    "amount": 559.11,
+    "date": "2026-05-21"
+  },
+  {
+    "id": "P9",
+    "client_id": "C2",
+    "amount": 1314.74,
+    "date": "2026-02-28"
+  },
+  {
+    "id": "P10",
+    "client_id": "C1",
+    "amount": 3675.69,
+    "date": "2026-03-24"
+  },
+  {
+    "id": "P11",
+    "client_id": "C2",
+    "amount": 4291.06,
+    "date": "2026-03-22"
+  },
+  {
+    "id": "P12",
+    "client_id": "C5",
+    "amount": 6812.68,
+    "date": "2026-09-08"
+  },
+  {
+    "id": "P13",
+    "client_id": "C1",
+    "amount": 2326.89,
+    "date": "2026-03-02"
+  },
+  {
+    "id": "P14",
+    "client_id": "C5",
+    "amount": 7022.42,
+    "date": "2026-04-28"
+  },
+  {
+    "id": "P15",
+    "client_id": "C7",
+    "amount": 1462.07,
+    "date": "2026-07-13"
+  },
+  {
+    "id": "P16",
+    "client_id": "C3",
+    "amount": 1398.78,
+    "date": "2026-09-01"
+  },
+  {
+    "id": "P17",
+    "client_id": "C6",
+    "amount": 2929.03,
+    "date": "2026-02-09"
+  },
+  {
+    "id": "P18",
+    "client_id": "C4",
+    "amount": 3619.89,
+    "date": "2026-12-13"
+  },
+  {
+    "id": "P19",
+    "client_id": "C5",
+    "amount": 832.24,
+    "date": "2026-06-23"
+  },
+  {
+    "id": "P20",
+    "client_id": "C3",
+    "amount": 2365.08,
+    "date": "2026-06-13"
+  },
+  {
+    "id": "P21",
+    "client_id": "C7",
+    "amount": 1411.93,
+    "date": "2026-05-02"
+  },
+  {
+    "id": "P22",
+    "client_id": "C7",
+    "amount": 1873.78,
+    "date": "2026-03-22"
+  },
+  {
+    "id": "P23",
+    "client_id": "C1",
+    "amount": 3818.16,
+    "date": "2026-04-16"
+  },
+  {
+    "id": "P24",
+    "client_id": "C4",
+    "amount": 848.91,
+    "date": "2026-03-29"
+  },
+  {
+    "id": "P25",
+    "client_id": "C7",
+    "amount": 486.12,
+    "date": "2026-06-23"
+  },
+  {
+    "id": "P26",
+    "client_id": "C3",
+    "amount": 2587.64,
+    "date": "2026-03-03"
+  },
+  {
+    "id": "P27",
+    "client_id": "C5",
+    "amount": 4858.28,
+    "date": "2026-01-27"
+  },
+  {
+    "id": "P28",
+    "client_id": "C7",
+    "amount": 3019.85,
+    "date": "2026-09-22"
+  },
+  {
+    "id": "P29",
+    "client_id": "C1",
+    "amount": 3346.49,
+    "date": "2026-06-15"
+  },
+  {
+    "id": "P30",
+    "client_id": "C2",
+    "amount": 4892.12,
+    "date": "2026-10-27"
+  },
+  {
+    "id": "P31",
+    "client_id": "C1",
+    "amount": 2850.1,
+    "date": "2026-08-06"
+  },
+  {
+    "id": "P32",
+    "client_id": "C3",
+    "amount": 729.12,
+    "date": "2026-09-02"
+  },
+  {
+    "id": "P33",
+    "client_id": "C4",
+    "amount": 2301.12,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "P34",
+    "client_id": "C7",
+    "amount": 1172.32,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "P35",
+    "client_id": "C2",
+    "amount": 842.94,
+    "date": "2026-03-30"
+  },
+  {
+    "id": "P36",
+    "client_id": "C2",
+    "amount": 519.7,
+    "date": "2026-09-18"
+  },
+  {
+    "id": "P37",
+    "client_id": "C6",
+    "amount": 203.07,
+    "date": "2026-05-27"
+  },
+  {
+    "id": "P38",
+    "client_id": "C5",
+    "amount": 651.23,
+    "date": "2026-03-02"
+  },
+  {
+    "id": "P39",
+    "client_id": "C8",
+    "amount": 1370.04,
+    "date": "2026-12-08"
+  },
+  {
+    "id": "P40",
+    "client_id": "C6",
+    "amount": 2897.12,
+    "date": "2026-02-12"
+  },
+  {
+    "id": "P41",
+    "client_id": "C7",
+    "amount": 4434.95,
+    "date": "2026-08-28"
+  },
+  {
+    "id": "P42",
+    "client_id": "C4",
+    "amount": 3454.61,
+    "date": "2026-02-03"
+  },
+  {
+    "id": "P43",
+    "client_id": "C1",
+    "amount": 3374.81,
+    "date": "2026-07-03"
+  },
+  {
+    "id": "P44",
+    "client_id": "C4",
+    "amount": 1193.73,
+    "date": "2026-03-15"
+  },
+  {
+    "id": "P45",
+    "client_id": "C5",
+    "amount": 729.54,
+    "date": "2026-07-28"
+  },
+  {
+    "id": "P46",
+    "client_id": "C3",
+    "amount": 1414.59,
+    "date": "2026-05-06"
+  },
+  {
+    "id": "P47",
+    "client_id": "C2",
+    "amount": 476.62,
+    "date": "2026-09-13"
+  },
+  {
+    "id": "P48",
+    "client_id": "C7",
+    "amount": 3822.41,
+    "date": "2026-05-22"
+  },
+  {
+    "id": "P49",
+    "client_id": "C7",
+    "amount": 3022.4,
+    "date": "2026-07-30"
+  },
+  {
+    "id": "P50",
+    "client_id": "C1",
+    "amount": 3340.19,
+    "date": "2026-06-27"
+  },
+  {
+    "id": "P51",
+    "client_id": "C5",
+    "amount": 4224.18,
+    "date": "2026-09-25"
+  },
+  {
+    "id": "P52",
+    "client_id": "C6",
+    "amount": 5575.03,
+    "date": "2026-09-13"
+  },
+  {
+    "id": "P53",
+    "client_id": "C1",
+    "amount": 4474.03,
+    "date": "2026-12-04"
+  },
+  {
+    "id": "P54",
+    "client_id": "C4",
+    "amount": 4651.68,
+    "date": "2026-04-28"
+  },
+  {
+    "id": "P55",
+    "client_id": "C6",
+    "amount": 4213.73,
+    "date": "2026-05-18"
+  },
+  {
+    "id": "P56",
+    "client_id": "C2",
+    "amount": 4390.74,
+    "date": "2026-08-01"
+  },
+  {
+    "id": "P57",
+    "client_id": "C6",
+    "amount": 5949.62,
+    "date": "2026-04-24"
+  },
+  {
+    "id": "P58",
+    "client_id": "C6",
+    "amount": 447.2,
+    "date": "2026-05-11"
+  },
+  {
+    "id": "P59",
+    "client_id": "C6",
+    "amount": 1141.87,
+    "date": "2026-09-13"
+  },
+  {
+    "id": "P60",
+    "client_id": "C6",
+    "amount": 755.87,
+    "date": "2026-09-02"
+  },
+  {
+    "id": "P61",
+    "client_id": "C6",
+    "amount": 1069.94,
+    "date": "2026-05-26"
+  },
+  {
+    "id": "P62",
+    "client_id": "C4",
+    "amount": 4126.83,
+    "date": "2026-07-09"
+  },
+  {
+    "id": "P63",
+    "client_id": "C8",
+    "amount": 7354.82,
+    "date": "2026-03-02"
+  },
+  {
+    "id": "P64",
+    "client_id": "C2",
+    "amount": 222.55,
+    "date": "2026-05-27"
+  },
+  {
+    "id": "P65",
+    "client_id": "C2",
+    "amount": 6724.86,
+    "date": "2026-05-21"
+  },
+  {
+    "id": "P66",
+    "client_id": "C5",
+    "amount": 2055.06,
+    "date": "2026-07-18"
+  },
+  {
+    "id": "P67",
+    "client_id": "C2",
+    "amount": 2993.41,
+    "date": "2026-01-24"
+  },
+  {
+    "id": "P68",
+    "client_id": "C2",
+    "amount": 2336.66,
+    "date": "2026-12-15"
+  },
+  {
+    "id": "P69",
+    "client_id": "C2",
+    "amount": 2709.02,
+    "date": "2026-09-23"
+  },
+  {
+    "id": "P70",
+    "client_id": "C3",
+    "amount": 1397.91,
+    "date": "2026-05-30"
+  },
+  {
+    "id": "P71",
+    "client_id": "C7",
+    "amount": 1767.23,
+    "date": "2026-04-07"
+  },
+  {
+    "id": "P72",
+    "client_id": "C2",
+    "amount": 4675.65,
+    "date": "2026-03-10"
+  },
+  {
+    "id": "P73",
+    "client_id": "C8",
+    "amount": 3153.77,
+    "date": "2026-04-17"
+  },
+  {
+    "id": "P74",
+    "client_id": "C7",
+    "amount": 2982.59,
+    "date": "2026-09-01"
+  },
+  {
+    "id": "P75",
+    "client_id": "C4",
+    "amount": 4607.32,
+    "date": "2026-05-02"
+  },
+  {
+    "id": "P76",
+    "client_id": "C4",
+    "amount": 135.24,
+    "date": "2026-02-14"
+  },
+  {
+    "id": "P77",
+    "client_id": "C4",
+    "amount": 430.26,
+    "date": "2026-01-28"
+  },
+  {
+    "id": "P78",
+    "client_id": "C4",
+    "amount": 4790.34,
+    "date": "2026-07-20"
+  },
+  {
+    "id": "P79",
+    "client_id": "C5",
+    "amount": 3760.37,
+    "date": "2026-09-06"
+  },
+  {
+    "id": "P80",
+    "client_id": "C4",
+    "amount": 411.85,
+    "date": "2026-02-12"
+  },
+  {
+    "id": "P81",
+    "client_id": "C8",
+    "amount": 4508.11,
+    "date": "2026-08-26"
+  },
+  {
+    "id": "P82",
+    "client_id": "C8",
+    "amount": 545.46,
+    "date": "2026-02-19"
+  },
+  {
+    "id": "P83",
+    "client_id": "C3",
+    "amount": 2717.29,
+    "date": "2026-05-31"
+  },
+  {
+    "id": "P84",
+    "client_id": "C3",
+    "amount": 1913.89,
+    "date": "2026-05-15"
+  },
+  {
+    "id": "P85",
+    "client_id": "C6",
+    "amount": 4252.72,
+    "date": "2026-05-29"
+  },
+  {
+    "id": "P86",
+    "client_id": "C3",
+    "amount": 5017.24,
+    "date": "2026-06-18"
+  },
+  {
+    "id": "P87",
+    "client_id": "C1",
+    "amount": 3034.83,
+    "date": "2026-10-03"
+  },
+  {
+    "id": "P88",
+    "client_id": "C5",
+    "amount": 1273.32,
+    "date": "2026-05-07"
+  },
+  {
+    "id": "P89",
+    "client_id": "C2",
+    "amount": 3440.38,
+    "date": "2026-06-13"
+  },
+  {
+    "id": "P90",
+    "client_id": "C8",
+    "amount": 346.07,
+    "date": "2026-12-08"
+  },
+  {
+    "id": "P91",
+    "client_id": "C3",
+    "amount": 2323.25,
+    "date": "2026-06-09"
+  },
+  {
+    "id": "P92",
+    "client_id": "C2",
+    "amount": 554.45,
+    "date": "2026-03-18"
+  },
+  {
+    "id": "P93",
+    "client_id": "C4",
+    "amount": 4506.84,
+    "date": "2026-08-11"
+  },
+  {
+    "id": "P94",
+    "client_id": "C8",
+    "amount": 4496.32,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "P95",
+    "client_id": "C2",
+    "amount": 848.92,
+    "date": "2026-04-21"
+  },
+  {
+    "id": "P96",
+    "client_id": "C8",
+    "amount": 537.07,
+    "date": "2026-02-10"
+  },
+  {
+    "id": "P97",
+    "client_id": "C4",
+    "amount": 6293.76,
+    "date": "2026-02-15"
+  },
+  {
+    "id": "P98",
+    "client_id": "C2",
+    "amount": 7680.12,
+    "date": "2026-02-20"
+  },
+  {
+    "id": "P99",
+    "client_id": "C6",
+    "amount": 646.61,
+    "date": "2026-09-03"
+  },
+  {
+    "id": "P100",
+    "client_id": "C7",
+    "amount": 1842.23,
+    "date": "2026-03-31"
+  },
+  {
+    "id": "P101",
+    "client_id": "C9",
+    "amount": 1005.0,
+    "date": "2026-06-02"
+  },
+  {
+    "id": "P102",
+    "client_id": "C9",
+    "amount": 1000.0,
+    "date": "2026-06-03"
+  },
+  {
+    "id": "P103",
+    "client_id": "C10",
+    "amount": 2000.0,
+    "date": "2026-06-11"
+  },
+  {
+    "id": "P104",
+    "client_id": "C10",
+    "amount": 2000.0,
+    "date": "2026-06-12"
+  }
+]

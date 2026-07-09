@@ -1,0 +1,7 @@
+[
+  { "type": "invoice", "id": "I1", "client_id": "C1", "amount": 1000.00, "date": "2026-03-01" },
+  { "type": "invoice", "id": "I2", "client_id": "C1", "amount": 500.00,  "date": "2026-03-05" },
+  { "type": "invoice", "id": "I3", "client_id": "C1", "amount": 750.00,  "date": "2026-04-01" },
+  { "type": "invoice", "id": "I4", "client_id": "C2", "amount": 200.00,  "date": "2026-03-01" },
+  { "type": "invoice", "id": "I5", "client_id": "C2", "amount": 200.00,  "date": "2026-03-02" }
+]

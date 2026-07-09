@@ -1,0 +1,730 @@
+[
+  {
+    "type": "invoice",
+    "id": "I1",
+    "client_id": "C2",
+    "amount": 222.55,
+    "date": "2026-05-21"
+  },
+  {
+    "type": "invoice",
+    "id": "I2",
+    "client_id": "C4",
+    "amount": 1193.73,
+    "date": "2026-02-22"
+  },
+  {
+    "type": "invoice",
+    "id": "I3",
+    "client_id": "C2",
+    "amount": 2993.41,
+    "date": "2026-01-17"
+  },
+  {
+    "type": "invoice",
+    "id": "I4",
+    "client_id": "C1",
+    "amount": 559.11,
+    "date": "2026-04-30"
+  },
+  {
+    "type": "invoice",
+    "id": "I5",
+    "client_id": "C1",
+    "amount": 2850.1,
+    "date": "2026-08-03"
+  },
+  {
+    "type": "invoice",
+    "id": "I6",
+    "client_id": "C4",
+    "amount": 2301.12,
+    "date": "2026-05-23"
+  },
+  {
+    "type": "invoice",
+    "id": "I7",
+    "client_id": "C1",
+    "amount": 3818.16,
+    "date": "2026-03-23"
+  },
+  {
+    "type": "invoice",
+    "id": "I8",
+    "client_id": "C7",
+    "amount": 1767.23,
+    "date": "2026-03-21"
+  },
+  {
+    "type": "invoice",
+    "id": "I9",
+    "client_id": "C4",
+    "amount": 4790.34,
+    "date": "2026-06-22"
+  },
+  {
+    "type": "invoice",
+    "id": "I10",
+    "client_id": "C2",
+    "amount": 554.45,
+    "date": "2026-02-19"
+  },
+  {
+    "type": "invoice",
+    "id": "I11",
+    "client_id": "C6",
+    "amount": 4252.72,
+    "date": "2026-05-16"
+  },
+  {
+    "type": "invoice",
+    "id": "I12",
+    "client_id": "C1",
+    "amount": 3675.69,
+    "date": "2026-03-05"
+  },
+  {
+    "type": "invoice",
+    "id": "I13",
+    "client_id": "C7",
+    "amount": 486.12,
+    "date": "2026-05-31"
+  },
+  {
+    "type": "invoice",
+    "id": "I14",
+    "client_id": "C6",
+    "amount": 2929.03,
+    "date": "2026-02-05"
+  },
+  {
+    "type": "invoice",
+    "id": "I15",
+    "client_id": "C1",
+    "amount": 3340.19,
+    "date": "2026-05-29"
+  },
+  {
+    "type": "invoice",
+    "id": "I16",
+    "client_id": "C2",
+    "amount": 4291.06,
+    "date": "2026-02-21"
+  },
+  {
+    "type": "invoice",
+    "id": "I17",
+    "client_id": "C7",
+    "amount": 1462.07,
+    "date": "2026-07-06"
+  },
+  {
+    "type": "invoice",
+    "id": "I18",
+    "client_id": "C3",
+    "amount": 1913.89,
+    "date": "2026-04-18"
+  },
+  {
+    "type": "invoice",
+    "id": "I19",
+    "client_id": "C5",
+    "amount": 3538.92,
+    "date": "2026-02-06"
+  },
+  {
+    "type": "invoice",
+    "id": "I20",
+    "client_id": "C3",
+    "amount": 2717.29,
+    "date": "2026-05-06"
+  },
+  {
+    "type": "invoice",
+    "id": "I21",
+    "client_id": "C3",
+    "amount": 2365.08,
+    "date": "2026-05-19"
+  },
+  {
+    "type": "invoice",
+    "id": "I22",
+    "client_id": "C4",
+    "amount": 3454.61,
+    "date": "2026-01-29"
+  },
+  {
+    "type": "invoice",
+    "id": "I23",
+    "client_id": "C4",
+    "amount": 4126.83,
+    "date": "2026-06-11"
+  },
+  {
+    "type": "invoice",
+    "id": "I24",
+    "client_id": "C7",
+    "amount": 1411.93,
+    "date": "2026-04-19"
+  },
+  {
+    "type": "invoice",
+    "id": "I25",
+    "client_id": "C6",
+    "amount": 1141.87,
+    "date": "2026-09-13"
+  },
+  {
+    "type": "invoice",
+    "id": "I26",
+    "client_id": "C7",
+    "amount": 4434.95,
+    "date": "2026-08-23"
+  },
+  {
+    "type": "invoice",
+    "id": "I27",
+    "client_id": "C3",
+    "amount": 1397.91,
+    "date": "2026-05-07"
+  },
+  {
+    "type": "invoice",
+    "id": "I28",
+    "client_id": "C5",
+    "amount": 3760.37,
+    "date": "2026-08-08"
+  },
+  {
+    "type": "invoice",
+    "id": "I29",
+    "client_id": "C7",
+    "amount": 1873.78,
+    "date": "2026-03-12"
+  },
+  {
+    "type": "invoice",
+    "id": "I30",
+    "client_id": "C8",
+    "amount": 545.46,
+    "date": "2026-01-25"
+  },
+  {
+    "type": "invoice",
+    "id": "I31",
+    "client_id": "C2",
+    "amount": 848.92,
+    "date": "2026-03-23"
+  },
+  {
+    "type": "invoice",
+    "id": "I32",
+    "client_id": "C7",
+    "amount": 3022.4,
+    "date": "2026-07-17"
+  },
+  {
+    "type": "invoice",
+    "id": "I33",
+    "client_id": "C7",
+    "amount": 3019.85,
+    "date": "2026-08-28"
+  },
+  {
+    "type": "invoice",
+    "id": "I34",
+    "client_id": "C5",
+    "amount": 4858.28,
+    "date": "2026-01-06"
+  },
+  {
+    "type": "invoice",
+    "id": "I35",
+    "client_id": "C2",
+    "amount": 3440.38,
+    "date": "2026-05-17"
+  },
+  {
+    "type": "invoice",
+    "id": "I36",
+    "client_id": "C6",
+    "amount": 646.61,
+    "date": "2026-08-11"
+  },
+  {
+    "type": "invoice",
+    "id": "I37",
+    "client_id": "C3",
+    "amount": 2323.25,
+    "date": "2026-05-15"
+  },
+  {
+    "type": "invoice",
+    "id": "I38",
+    "client_id": "C3",
+    "amount": 2587.64,
+    "date": "2026-02-24"
+  },
+  {
+    "type": "invoice",
+    "id": "I39",
+    "client_id": "C5",
+    "amount": 4224.18,
+    "date": "2026-09-17"
+  },
+  {
+    "type": "invoice",
+    "id": "I40",
+    "client_id": "C4",
+    "amount": 848.91,
+    "date": "2026-03-24"
+  },
+  {
+    "type": "invoice",
+    "id": "I41",
+    "client_id": "C1",
+    "amount": 3034.83,
+    "date": "2026-09-08"
+  },
+  {
+    "type": "invoice",
+    "id": "I42",
+    "client_id": "C1",
+    "amount": 648.15,
+    "date": "2026-07-05"
+  },
+  {
+    "type": "invoice",
+    "id": "I43",
+    "client_id": "C5",
+    "amount": 1273.32,
+    "date": "2026-05-04"
+  },
+  {
+    "type": "invoice",
+    "id": "I44",
+    "client_id": "C2",
+    "amount": 519.7,
+    "date": "2026-09-06"
+  },
+  {
+    "type": "invoice",
+    "id": "I45",
+    "client_id": "C2",
+    "amount": 4892.12,
+    "date": "2026-09-30"
+  },
+  {
+    "type": "invoice",
+    "id": "I46",
+    "client_id": "C3",
+    "amount": 729.12,
+    "date": "2026-09-01"
+  },
+  {
+    "type": "invoice",
+    "id": "I47",
+    "client_id": "C3",
+    "amount": 1398.78,
+    "date": "2026-08-05"
+  },
+  {
+    "type": "invoice",
+    "id": "I48",
+    "client_id": "C4",
+    "amount": 4651.68,
+    "date": "2026-04-13"
+  },
+  {
+    "type": "invoice",
+    "id": "I49",
+    "client_id": "C5",
+    "amount": 2055.06,
+    "date": "2026-07-11"
+  },
+  {
+    "type": "invoice",
+    "id": "I50",
+    "client_id": "C8",
+    "amount": 4508.11,
+    "date": "2026-08-20"
+  },
+  {
+    "type": "invoice",
+    "id": "I51",
+    "client_id": "C2",
+    "amount": 1314.74,
+    "date": "2026-02-02"
+  },
+  {
+    "type": "invoice",
+    "id": "I52",
+    "client_id": "C6",
+    "amount": 203.07,
+    "date": "2026-04-28"
+  },
+  {
+    "type": "invoice",
+    "id": "I53",
+    "client_id": "C4",
+    "amount": 135.24,
+    "date": "2026-01-31"
+  },
+  {
+    "type": "invoice",
+    "id": "I54",
+    "client_id": "C4",
+    "amount": 430.26,
+    "date": "2026-01-17"
+  },
+  {
+    "type": "invoice",
+    "id": "I55",
+    "client_id": "C6",
+    "amount": 447.2,
+    "date": "2026-05-02"
+  },
+  {
+    "type": "invoice",
+    "id": "I56",
+    "client_id": "C5",
+    "amount": 3377.99,
+    "date": "2026-04-20"
+  },
+  {
+    "type": "invoice",
+    "id": "I57",
+    "client_id": "C5",
+    "amount": 3644.43,
+    "date": "2026-04-21"
+  },
+  {
+    "type": "invoice",
+    "id": "I58",
+    "client_id": "C4",
+    "amount": 3944.64,
+    "date": "2026-07-28"
+  },
+  {
+    "type": "invoice",
+    "id": "I59",
+    "client_id": "C4",
+    "amount": 562.2,
+    "date": "2026-07-30"
+  },
+  {
+    "type": "invoice",
+    "id": "I60",
+    "client_id": "C6",
+    "amount": 2175.54,
+    "date": "2026-08-28"
+  },
+  {
+    "type": "invoice",
+    "id": "I61",
+    "client_id": "C6",
+    "amount": 3399.49,
+    "date": "2026-09-05"
+  },
+  {
+    "type": "invoice",
+    "id": "I62",
+    "client_id": "C1",
+    "amount": 2072.84,
+    "date": "2026-06-23"
+  },
+  {
+    "type": "invoice",
+    "id": "I63",
+    "client_id": "C1",
+    "amount": 1318.42,
+    "date": "2026-06-23"
+  },
+  {
+    "type": "invoice",
+    "id": "I64",
+    "client_id": "C8",
+    "amount": 786.89,
+    "date": "2026-04-04"
+  },
+  {
+    "type": "invoice",
+    "id": "I65",
+    "client_id": "C8",
+    "amount": 2366.88,
+    "date": "2026-04-09"
+  },
+  {
+    "type": "invoice",
+    "id": "I66",
+    "client_id": "C8",
+    "amount": 4059.31,
+    "date": "2026-02-20"
+  },
+  {
+    "type": "invoice",
+    "id": "I67",
+    "client_id": "C8",
+    "amount": 3295.51,
+    "date": "2026-03-01"
+  },
+  {
+    "type": "invoice",
+    "id": "I68",
+    "client_id": "C2",
+    "amount": 4639.2,
+    "date": "2026-05-02"
+  },
+  {
+    "type": "invoice",
+    "id": "I69",
+    "client_id": "C2",
+    "amount": 2091.43,
+    "date": "2026-05-10"
+  },
+  {
+    "type": "invoice",
+    "id": "I70",
+    "client_id": "C4",
+    "amount": 4336.79,
+    "date": "2026-01-31"
+  },
+  {
+    "type": "invoice",
+    "id": "I71",
+    "client_id": "C4",
+    "amount": 1956.97,
+    "date": "2026-02-02"
+  },
+  {
+    "type": "invoice",
+    "id": "I72",
+    "client_id": "C5",
+    "amount": 4639.94,
+    "date": "2026-08-21"
+  },
+  {
+    "type": "invoice",
+    "id": "I73",
+    "client_id": "C5",
+    "amount": 2172.74,
+    "date": "2026-08-27"
+  },
+  {
+    "type": "invoice",
+    "id": "I74",
+    "client_id": "C3",
+    "amount": 1030.5,
+    "date": "2026-04-22"
+  },
+  {
+    "type": "invoice",
+    "id": "I75",
+    "client_id": "C3",
+    "amount": 2937.98,
+    "date": "2026-04-24"
+  },
+  {
+    "type": "invoice",
+    "id": "I76",
+    "client_id": "C6",
+    "amount": 380.11,
+    "date": "2026-09-02"
+  },
+  {
+    "type": "invoice",
+    "id": "I77",
+    "client_id": "C6",
+    "amount": 378.71,
+    "date": "2026-09-02"
+  },
+  {
+    "type": "invoice",
+    "id": "I78",
+    "client_id": "C2",
+    "amount": 4271.58,
+    "date": "2026-02-05"
+  },
+  {
+    "type": "invoice",
+    "id": "I79",
+    "client_id": "C2",
+    "amount": 3408.54,
+    "date": "2026-02-09"
+  },
+  {
+    "type": "invoice",
+    "id": "I80",
+    "client_id": "C7",
+    "amount": 687.44,
+    "date": "2026-05-07"
+  },
+  {
+    "type": "invoice",
+    "id": "I81",
+    "client_id": "C7",
+    "amount": 3134.97,
+    "date": "2026-05-12"
+  },
+  {
+    "type": "invoice",
+    "id": "I82",
+    "client_id": "C6",
+    "amount": 4680.06,
+    "date": "2026-04-15"
+  },
+  {
+    "type": "invoice",
+    "id": "I83",
+    "client_id": "C6",
+    "amount": 1269.56,
+    "date": "2026-04-15"
+  },
+  {
+    "type": "invoice",
+    "id": "I84",
+    "client_id": "C3",
+    "amount": 3391.28,
+    "date": "2026-06-03"
+  },
+  {
+    "type": "invoice",
+    "id": "I85",
+    "client_id": "C3",
+    "amount": 1649.27,
+    "date": "2026-06-08"
+  },
+  {
+    "type": "invoice",
+    "id": "I86",
+    "client_id": "C1",
+    "amount": 2345.6,
+    "date": "2026-02-21"
+  },
+  {
+    "type": "invoice",
+    "id": "I87",
+    "client_id": "C2",
+    "amount": 2734.41,
+    "date": "2026-09-17"
+  },
+  {
+    "type": "invoice",
+    "id": "I88",
+    "client_id": "C5",
+    "amount": 749.04,
+    "date": "2026-06-28"
+  },
+  {
+    "type": "invoice",
+    "id": "I89",
+    "client_id": "C2",
+    "amount": 4408.42,
+    "date": "2026-07-09"
+  },
+  {
+    "type": "invoice",
+    "id": "I90",
+    "client_id": "C5",
+    "amount": 872.96,
+    "date": "2026-06-04"
+  },
+  {
+    "type": "invoice",
+    "id": "I91",
+    "client_id": "C1",
+    "amount": 3372.53,
+    "date": "2026-06-03"
+  },
+  {
+    "type": "invoice",
+    "id": "I92",
+    "client_id": "C2",
+    "amount": 4700.76,
+    "date": "2026-03-10"
+  },
+  {
+    "type": "invoice",
+    "id": "I93",
+    "client_id": "C5",
+    "amount": 665.6,
+    "date": "2026-02-24"
+  },
+  {
+    "type": "invoice",
+    "id": "I94",
+    "client_id": "C3",
+    "amount": 1434.51,
+    "date": "2026-04-18"
+  },
+  {
+    "type": "invoice",
+    "id": "I95",
+    "client_id": "C6",
+    "amount": 1097.63,
+    "date": "2026-05-16"
+  },
+  {
+    "type": "invoice",
+    "id": "I96",
+    "client_id": "C8",
+    "amount": 1330.49,
+    "date": "2026-01-27"
+  },
+  {
+    "type": "invoice",
+    "id": "I97",
+    "client_id": "C2",
+    "amount": 3207.99,
+    "date": "2026-05-22"
+  },
+  {
+    "type": "invoice",
+    "id": "I98",
+    "client_id": "C1",
+    "amount": 117.37,
+    "date": "2026-03-08"
+  },
+  {
+    "type": "invoice",
+    "id": "I99",
+    "client_id": "C5",
+    "amount": 891.75,
+    "date": "2026-08-15"
+  },
+  {
+    "type": "invoice",
+    "id": "I100",
+    "client_id": "C7",
+    "amount": 2848.44,
+    "date": "2026-02-27"
+  },
+  {
+    "type": "invoice",
+    "id": "I101",
+    "client_id": "C9",
+    "amount": 1005.0,
+    "date": "2026-06-01"
+  },
+  {
+    "type": "invoice",
+    "id": "I102",
+    "client_id": "C9",
+    "amount": 1030.0,
+    "date": "2026-06-01"
+  },
+  {
+    "type": "invoice",
+    "id": "I103",
+    "client_id": "C10",
+    "amount": 2000.0,
+    "date": "2026-06-01"
+  },
+  {
+    "type": "invoice",
+    "id": "I104",
+    "client_id": "C10",
+    "amount": 2000.0,
+    "date": "2026-06-10"
+  }
+]
